@@ -1,0 +1,216 @@
+🚀 Kubernetes Roadmap for DevOps Engineers
+
+A complete beginner-to-advanced guide
+
+🟩 Level 1 — Kubernetes Basics (Must Learn First)
+1. Kubernetes Architecture
+
+Control Plane
+
+Worker Nodes
+
+kubelet
+
+kube-proxy
+
+Container runtime
+
+Pod networking
+
+2. Core Kubernetes Objects
+
+Pod
+
+Deployment
+
+Service (ClusterIP, NodePort, LoadBalancer)
+
+ConfigMap
+
+Secret
+
+3. kubectl & YAML Basics
+
+kubectl apply
+
+kubectl delete
+
+kubectl describe
+
+kubectl logs
+
+kubectl exec
+
+Writing basic YAML files
+
+🟧 Level 2 — Real DevOps Workloads
+4. Controllers
+
+ReplicaSet
+
+StatefulSet
+
+DaemonSet
+
+5. Ingress
+
+Ingress Controller (NGINX, AWS ALB Ingress Controller)
+
+Host/path based routing
+
+TLS certificates
+
+6. Volumes & Storage
+
+PVC (PersistentVolumeClaim)
+
+PV (PersistentVolume)
+
+StorageClass
+
+EBS / EFS (in AWS)
+
+7. Probes
+
+livenessProbe
+
+readinessProbe
+
+startupProbe
+
+8. Resource Requests & Limits
+
+CPU & Memory
+
+Prevent resource starvation
+
+Required for production pods
+
+🟥 Level 3 — DevOps CI/CD & Packaging
+9. Helm
+
+Helm charts
+
+Templates
+
+values.yaml
+
+Releasing apps using Helm
+
+10. Kustomize
+
+Base / Overlay structure
+
+Patching resources
+
+11. GitOps
+
+ArgoCD
+
+FluxCD
+
+Auto-sync Git → Cluster
+
+12. CI/CD for Kubernetes
+
+Deploy apps using:
+
+GitHub Actions
+
+GitLab CI
+
+Jenkins
+
+🔵 Level 4 — Advanced Kubernetes Skills
+13. Networking & Policies
+
+CNI (Calico, Cilium)
+
+Pod networking
+
+Services & DNS
+
+NetworkPolicies
+
+14. Security
+
+RBAC
+
+Service accounts
+
+Pod Security Standards
+
+Secret encryption
+
+IAM Roles for Service Accounts (IRSA – AWS)
+
+15. Autoscaling
+
+Horizontal Pod Autoscaler (HPA)
+
+Vertical Pod Autoscaler (VPA)
+
+Cluster Autoscaler
+
+16. Observability & Monitoring
+
+Prometheus
+
+Grafana
+
+Loki
+
+Tempo
+
+New Relic / Datadog
+
+🟣 Level 5 — Cloud & Infrastructure (AWS Focus)
+17. Amazon EKS (Advanced DevOps Skill)
+
+Managed NodeGroups
+
+Fargate
+
+EKS Networking
+
+AWS Load Balancer Controller
+
+EBS/EFS CSI drivers
+
+Cluster updates & upgrades
+
+18. Infrastructure as Code (IaC)
+
+Terraform
+
+Terragrunt
+
+Provisioning EKS + VPC + NodeGroups
+
+Automating deployments
+
+✔️ Simple Learning Order (Highly Recommended)
+
+Pods → Deployments → Services
+
+ConfigMaps / Secrets
+
+Ingress
+
+Storage
+
+Probes
+
+Helm
+
+Autoscaling
+
+Monitoring
+
+EKS
+
+Terraform
+
+🎯 Goal
+
+If you complete this roadmap, you’ll be fully ready to work on real-world Kubernetes DevOps projects in production.
